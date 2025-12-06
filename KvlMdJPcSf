@@ -1,0 +1,13 @@
+```python
+import random
+
+options = ["head", "tail"]
+result = random.choice(options)
+
+print("The coin flip result is:", result)
+
+if result == "head":
+    print("You win!")
+else:
+    print("You lose!")
+```
